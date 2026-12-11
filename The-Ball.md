@@ -1,0 +1,1 @@
+The player controls the ball with the arrow keys. The ball can move left and right in the scene, even while in the air. The ball is moved by adding force to its rigid body, meaning it will accelerate the longer an arrow key is held down.
